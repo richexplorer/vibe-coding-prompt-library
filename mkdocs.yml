@@ -1,5 +1,5 @@
 site_name: Vibe Coding Prompt Library
-site_url: https://greta-vibe-coding-prompts.readthedocs.io/
+site_url: https://greta-vibe-coding-prompt-library.readthedocs.io/en/latest/
 repo_url: https://github.com/richexplorer/vibe-coding-prompt-library
 theme:
   name: readthedocs
