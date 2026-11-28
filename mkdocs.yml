@@ -1,0 +1,8 @@
+site_name: Vibe Coding Prompt Library
+site_url: https://greta-vibe-coding-prompts.readthedocs.io/
+repo_url: https://github.com/richexplorer/vibe-coding-prompt-library
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - App brief template: app-brief-template.md
